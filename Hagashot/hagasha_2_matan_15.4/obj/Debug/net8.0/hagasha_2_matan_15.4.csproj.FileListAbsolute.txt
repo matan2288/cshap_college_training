@@ -1,0 +1,14 @@
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/obj/Debug/net8.0/hagasha_2_matan_15.4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/obj/Debug/net8.0/hagasha_2_matan_15.4.AssemblyInfoInputs.cache
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/obj/Debug/net8.0/hagasha_2_matan_15.4.AssemblyInfo.cs
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/obj/Debug/net8.0/hagasha_2_matan_15.4.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/bin/Debug/net8.0/hagasha_2_matan_15.4
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/bin/Debug/net8.0/hagasha_2_matan_15.4.deps.json
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/bin/Debug/net8.0/hagasha_2_matan_15.4.runtimeconfig.json
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/bin/Debug/net8.0/hagasha_2_matan_15.4.dll
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/bin/Debug/net8.0/hagasha_2_matan_15.4.pdb
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/obj/Debug/net8.0/hagasha_2_matan_15.4.dll
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/obj/Debug/net8.0/refint/hagasha_2_matan_15.4.dll
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/obj/Debug/net8.0/hagasha_2_matan_15.4.pdb
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/obj/Debug/net8.0/hagasha_2_matan_15.4.genruntimeconfig.cache
+/Users/user/Desktop/Code/C#/Hagashot/hagasha_2_matan_15.4/obj/Debug/net8.0/ref/hagasha_2_matan_15.4.dll

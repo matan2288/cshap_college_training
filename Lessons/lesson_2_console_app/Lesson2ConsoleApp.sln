@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson2ConsoleApp", "Lesson2ConsoleApp\Lesson2ConsoleApp.csproj", "{357B008B-C545-4A56-9235-168BED3371F6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lesson_3_14.3", "lesson_3_14.3", "{E4A059DB-E2A1-4011-9274-0B2988043F8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson_3", "lesson_3_14.3\Lesson_3\Lesson_3.csproj", "{3B00C414-E794-40BC-BACF-62534957984C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson_4", "..\lesson_4_control_statements_21.3\Lesson_4\Lesson_4.csproj", "{8F750A89-C4F2-4A12-A24A-F222735B39B0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "hagasha_2_15.4", "hagasha_2_15.4\hagasha_2_15.4.csproj", "{CF6992AD-2F2E-4101-86CC-CA37801E5FBE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "hagasha_2_matan_15.4", "..\Hagashot\hagasha_2_matan_15.4\hagasha_2_matan_15.4.csproj", "{75578C15-E768-4D3D-80C8-69746C751F25}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson6", "..\lesson_6_4.4\Lesson6\Lesson6.csproj", "{38465F41-4E8D-48FE-A863-F762A7D99501}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{357B008B-C545-4A56-9235-168BED3371F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{357B008B-C545-4A56-9235-168BED3371F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{357B008B-C545-4A56-9235-168BED3371F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{357B008B-C545-4A56-9235-168BED3371F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3B00C414-E794-40BC-BACF-62534957984C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B00C414-E794-40BC-BACF-62534957984C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B00C414-E794-40BC-BACF-62534957984C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B00C414-E794-40BC-BACF-62534957984C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F750A89-C4F2-4A12-A24A-F222735B39B0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F750A89-C4F2-4A12-A24A-F222735B39B0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F750A89-C4F2-4A12-A24A-F222735B39B0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F750A89-C4F2-4A12-A24A-F222735B39B0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF6992AD-2F2E-4101-86CC-CA37801E5FBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF6992AD-2F2E-4101-86CC-CA37801E5FBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF6992AD-2F2E-4101-86CC-CA37801E5FBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF6992AD-2F2E-4101-86CC-CA37801E5FBE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75578C15-E768-4D3D-80C8-69746C751F25}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75578C15-E768-4D3D-80C8-69746C751F25}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75578C15-E768-4D3D-80C8-69746C751F25}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75578C15-E768-4D3D-80C8-69746C751F25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38465F41-4E8D-48FE-A863-F762A7D99501}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38465F41-4E8D-48FE-A863-F762A7D99501}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38465F41-4E8D-48FE-A863-F762A7D99501}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38465F41-4E8D-48FE-A863-F762A7D99501}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3B00C414-E794-40BC-BACF-62534957984C} = {E4A059DB-E2A1-4011-9274-0B2988043F8D}
+	EndGlobalSection
+EndGlobal

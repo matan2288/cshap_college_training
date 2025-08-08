@@ -1,0 +1,4 @@
+/Users/user/Desktop/Code/C#/Lessons/lesson_9_25.4/obj/Debug/net8.0/Lesson6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/Code/C#/Lessons/lesson_9_25.4/obj/Debug/net8.0/Lesson6.AssemblyInfoInputs.cache
+/Users/user/Desktop/Code/C#/Lessons/lesson_9_25.4/obj/Debug/net8.0/Lesson6.AssemblyInfo.cs
+/Users/user/Desktop/Code/C#/Lessons/lesson_9_25.4/obj/Debug/net8.0/Lesson6.csproj.CoreCompileInputs.cache

@@ -1,0 +1,14 @@
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/bin/Debug/net8.0/Lesson6
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/bin/Debug/net8.0/Lesson6.deps.json
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/bin/Debug/net8.0/Lesson6.runtimeconfig.json
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/bin/Debug/net8.0/Lesson6.dll
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/bin/Debug/net8.0/Lesson6.pdb
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/obj/Debug/net8.0/Lesson6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/obj/Debug/net8.0/Lesson6.AssemblyInfoInputs.cache
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/obj/Debug/net8.0/Lesson6.AssemblyInfo.cs
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/obj/Debug/net8.0/Lesson6.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/obj/Debug/net8.0/Lesson6.dll
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/obj/Debug/net8.0/refint/Lesson6.dll
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/obj/Debug/net8.0/Lesson6.pdb
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/obj/Debug/net8.0/Lesson6.genruntimeconfig.cache
+/Users/user/Desktop/Code/C#/Lessons/lesson_6_4.4/obj/Debug/net8.0/ref/Lesson6.dll
